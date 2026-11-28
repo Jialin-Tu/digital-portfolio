@@ -50,7 +50,7 @@ I submitted a test message through the local website and confirmed that it arriv
 
 The form now includes a sending state, submission feedback and a direct email link. Error handling has been added, but the failure case still needs to be tested.
 
-FormSubmit is a third-party service, so message delivery depends on its availability. I will repeat the delivery test after deployment.
+FormSubmit is a third-party service, so message delivery depends on its availability. The local delivery check is recorded above. After deployment, I also confirmed delivery from the published site; that result is recorded in the GitHub Pages Deployment section below.
 
 ## Home Page Animation
 
@@ -87,7 +87,7 @@ I then pushed commit `7e6d8ff` with the updated deployment and contact test note
 
 I reviewed the published website using the recruiter scenario. I started on the home page, selected View Projects, filtered by Vue.js, read a project description and then found the Contact page.
 
-I could find each action and complete the task. The project information made the purpose, technologies and my contribution clear.
+I could follow the route from Home to Projects and Contact and complete the navigation task. The project cards provided descriptions and technology lists, but the team project still needed a more specific explanation of my individual contribution.
 
 This was my own walkthrough using the persona. A recruiter has not yet tested the website, so feedback from another person would help check these findings.
 
